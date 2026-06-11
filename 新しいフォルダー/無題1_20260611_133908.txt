@@ -1,0 +1,9 @@
+/.metadata/
+.env
+
+*.o
+*.exe
+*.tmp
+
+/*
+!/src
